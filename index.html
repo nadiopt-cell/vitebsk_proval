@@ -797,7 +797,7 @@ legend.addTo(map);
 const t=L.control({position:'topleft'});
 t.onAdd=function(){
  const d=L.DomUtil.create('div','title');
- d.innerHTML='Витебск: опасность провалов грунта';
+ d.innerHTML='Витебск: опасность провалов грунта · <a href="en/" style="font-size:12px">EN</a>';
  return d;};
 t.addTo(map);
 
